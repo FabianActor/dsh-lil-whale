@@ -415,6 +415,7 @@ pwsh -File scripts\fish.ps1 upgrade-check -Mark 1.7.2   # 做完以后记账
 | 每一版改了什么、为什么                     | [`CHANGELOG.md`](CHANGELOG.md)                                                 |
 | 账本有哪些、每一版 `fmt` 是什么意思        | [日志都记在哪](./docs/detail/日志都记在哪.md)                                  |
 | 自主触发做到哪了（给外部读者的一页现状）   | [她自己怎么醒来](./docs/detail/她自己怎么醒来.md)                              |
+| 项目暂停了 / 怎么恢复                      | [交接：项目暂停](./docs/交接-项目暂停-2026-12-06.md)                           |
 
 历史记录（观察、交接演练、评审意见）在 `docs\archive\`，不删——它们是证据。
 
